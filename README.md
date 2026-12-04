@@ -1,4 +1,4 @@
-# Hi, I'm Patrick! 👋
+# Hi, I'm Patrick Iyiakimo! 👋
 
 <div align="left">
   <a href="https://www.linkedin.com/in/patrick-iyiakimo-6a15a226a/">
